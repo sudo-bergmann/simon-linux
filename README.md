@@ -21,7 +21,7 @@ An Arch-based live ISO with a graphical installer
 Requirements: an up-to-date Arch Linux host with `archiso` and `base-devel`.
 
 ```sh
-git clone https://github.com/<you>/simon-linux.git ~/mydistro
+git clone https://github.com/sudo-bergmann/simon-linux.git ~/mydistro
 cd ~/mydistro
 ./build.sh
 ```
