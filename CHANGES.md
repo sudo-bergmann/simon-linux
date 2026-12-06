@@ -178,3 +178,14 @@
   build.sh now builds from there. `~/calamares-pkgbuild` is no longer used by the build.
 - README.md: features, how to build, layout, known limitations, credits/licenses.
 - LICENSE: GPL-3.0-or-later (same as the archiso releng profile); README License section.
+
+### Bare-metal test fix: "Bad unpackfs configuration"
+- Cause: on machines with enough RAM (16 GB laptop), archiso copied the live image to RAM
+  automatically and unmounted /run/archiso/bootmnt, so unpackfs couldn't find
+  arch/x86_64/airootfs.sfs or the kernel. The 6 GB VM didn't trigger this.
+- Fix: `copytoram=n` added to every local boot entry (efiboot/loader/entries 01 + 02,
+  syslinux/archiso_sys-linux.cfg, grub/grub.cfg, grub/loopback.cfg). PXE entries unchanged.
+  The USB stick must stay plugged in during installation.
+- Workaround for already-built ISOs: in the live system run
+  `sudo mkdir -p /run/archiso/bootmnt && sudo mount -o ro /dev/disk/by-label/<ISO label> /run/archiso/bootmnt`
+  before starting the installer, or press `e` in the boot menu and append `copytoram=n`.
