@@ -177,3 +177,4 @@
 - Calamares PKGBUILD copied into `pkgbuilds/calamares/` (with a regenerated .SRCINFO);
   build.sh now builds from there. `~/calamares-pkgbuild` is no longer used by the build.
 - README.md: features, how to build, layout, known limitations, credits/licenses.
+- LICENSE: GPL-3.0-or-later (same as the archiso releng profile); README License section.

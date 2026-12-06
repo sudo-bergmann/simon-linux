@@ -86,3 +86,9 @@ The commented line below it switches to xz for a smaller release ISO.
   [`airootfs/etc/calamares/images/desktops/CREDITS.txt`](airootfs/etc/calamares/images/desktops/CREDITS.txt).
 - Packages built from the AUR keep their own licenses; their PKGBUILDs are fetched from
   the AUR by `build.sh` and are not part of this repository.
+
+## License
+
+Simon Linux is licensed under the **GNU General Public License v3.0 or later**,
+see [`LICENSE`](LICENSE). This matches the archiso `releng` profile it is based on.
+Third-party artwork and themes listed above keep their own licenses.
