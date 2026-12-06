@@ -1,0 +1,114 @@
+- name: "Default"
+  description: "Basic tools every system needs. Always installed."
+  selected: true
+  immutable: true
+  packages:
+    - btop
+    - git
+    - base-devel
+    - flatpak
+    - unzip
+    - zip
+    - 7zip
+    - ntfs-3g
+    - bash-completion
+
+- name: "Simon's Picks"
+  description: "Simon's personal selection for gaming and everyday use."
+  selected: false
+  packages:
+    - steam
+    - discord
+    - firefox
+    - obs-studio
+    - dolphin-emu
+    - wine
+    - kitty
+    - gimp
+    - libreoffice-fresh
+    - freecad
+    - kicad
+    - kicad-library
+    - virt-manager
+    - qemu-full
+    - atuin
+    - imagemagick
+    - speedtest-cli
+    - cmatrix
+    - sl
+    - peazip
+    # from ~/localrepo (AUR, bundled on the ISO as /opt/simon-localrepo)
+    - protonup-qt
+    - envycontrol
+    - atlauncher
+
+- name: "Custom"
+  description: "Pick individual programs yourself."
+  selected: false
+  expanded: false
+  subgroups:
+    - name: "Gaming"
+      description: "Games, launchers and emulators"
+      packages:
+        - steam
+        - lutris
+        - wine
+        - winetricks
+        - gamescope
+        - mangohud
+        - lib32-mangohud
+        - gamemode
+        - lib32-gamemode
+        - prismlauncher
+        - retroarch
+        - dolphin-emu
+
+    - name: "Internet"
+      description: "Browsers and communication"
+      packages:
+        - chromium
+        - thunderbird
+        - discord
+        - qbittorrent
+
+    - name: "Media"
+      description: "Video, audio and streaming"
+      packages:
+        - vlc
+        - mpv
+        - obs-studio
+        - audacity
+        - kdenlive
+        - spotify-launcher
+
+    - name: "Graphics"
+      description: "Image editing and 3D"
+      packages:
+        - gimp
+        - krita
+        - inkscape
+        - blender
+
+    - name: "Office"
+      description: "Documents and productivity"
+      packages:
+        - libreoffice-fresh
+        - okular
+        - keepassxc
+
+    - name: "Development"
+      description: "Coding and tools"
+      packages:
+        - code
+        - neovim
+        - python
+        - python-pip
+        - docker
+        - docker-compose
+
+    - name: "System"
+      description: "Backups and system tools"
+      packages:
+        - timeshift
+        - gparted
+        - htop

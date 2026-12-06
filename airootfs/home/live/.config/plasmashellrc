@@ -1,0 +1,64 @@
+[Applets][1]
+activityId=0f572c85-dedd-4dd3-ac54-ef8c1e7b9d37
+formfactor=0
+immutability=1
+lastScreen=0
+location=0
+plugin=org.kde.bigscreen.homescreen
+wallpaperplugin=org.kde.slideshow
+
+[Applets][1][Shortcuts]
+global=Meta+F1
+
+[Applets][1][Wallpaper][org.kde.slideshow][General]
+Image=file:///usr/share/wallpapers/Mountain/
+SlideInterval=480
+SlidePaths=/usr/share/wallpapers/
+
+[Applets][2]
+activityId=0f572c85-dedd-4dd3-ac54-ef8c1e7b9d37
+formfactor=0
+immutability=1
+lastScreen=1
+location=0
+plugin=org.kde.bigscreen.homescreen
+wallpaperplugin=org.kde.slideshow
+
+[Applets][2][Wallpaper][org.kde.slideshow][General]
+Image=file:///usr/share/wallpapers/Honeywave/
+SlideInterval=480
+SlidePaths=/usr/share/wallpapers/
+
+[Notification Messages]
+klipperClearHistoryAskAgain=false
+
+[PlasmaViews][Panel 120]
+alignment=132
+floating=1
+panelLengthMode=1
+panelOpacity=0
+panelVisibility=1
+shell=org.kde.plasma.desktop
+
+[PlasmaViews][Panel 120][Defaults]
+maxLength=895
+minLength=540
+offset=0
+thickness=40
+
+[PlasmaViews][Panel 98]
+alignment=132
+floating=1
+panelLengthMode=0
+panelOpacity=0
+panelVisibility=0
+shell=org.kde.plasma.desktop
+
+[PlasmaViews][Panel 98][Defaults]
+maxLength=2160
+minLength=2160
+offset=0
+thickness=29
+
+[Updates]
+performed=/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/digitalclock_migrate_font_settings.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/move_desktop_layout_config.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/maintain_existing_desktop_icon_sizes.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/taskmanager_configUpdate_wheelEnabled.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/migrate_font_weights.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/keyboardlayout_migrateiconsetting.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/mediaframe_migrate_useBackground_setting.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/digitalclock_rename_timezonedisplay_key.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/folderview_fix_recursive_screenmapping.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/unlock_widgets.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/klipper_clear_config.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/no_middle_click_paste_on_panels.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/keyboardlayout_remove_shortcut.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/digitalclock_migrate_showseconds_setting.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/containmentactions_middlebutton.js,/usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates/systemloadviewer_systemmonitor.js

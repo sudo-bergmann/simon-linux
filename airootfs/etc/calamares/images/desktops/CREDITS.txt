@@ -1,0 +1,27 @@
+Desktop previews for the Calamares "Desktop" page (packagechooser@desktop).
+All images from Wikimedia Commons, scaled/cropped to 800x450.
+
+plasma.jpg    KDE Plasma 6 screenshot.png – KDE – GPL
+              https://commons.wikimedia.org/wiki/File:KDE_Plasma_6_screenshot.png
+gnome.jpg     GNOME 43.png – The GNOME project – CC BY-SA 4.0
+              https://commons.wikimedia.org/wiki/File:GNOME_43.png
+hyprland.jpg  Hyprland screen.png – Worthymelight – CC BY 4.0
+              https://commons.wikimedia.org/wiki/File:Hyprland_screen.png
+xfce.jpg      XFCE 4.20.png – GPL
+              https://commons.wikimedia.org/wiki/File:XFCE_4.20.png
+cinnamon.jpg  Ubuntu Cinnamon 25.10 default desktop - English.png – Joshua Peisach and the Ubuntu Cinnamon team – GPL
+              https://commons.wikimedia.org/wiki/File:Ubuntu_Cinnamon_25.10_default_desktop_-_English.png
+cosmic.jpg    Pop! OS 24.04 LTS default desktop - English.png – System76 – GPLv3
+              https://commons.wikimedia.org/wiki/File:Pop!_OS_24.04_LTS_default_desktop_-_English.png
+mate.jpg      Mate-screenshot-archl.png – MikoSushi – GPL (letterboxed)
+              https://commons.wikimedia.org/wiki/File:Mate-screenshot-archl.png
+budgie.jpg    Ubuntu Budgie 25.10 default desktop - English.png – Ubuntu Budgie Team – GPL
+              https://commons.wikimedia.org/wiki/File:Ubuntu_Budgie_25.10_default_desktop_-_English.png
+lxqt.jpg      LXQt 2.0.0 Ambiance screenshot.png – LXQt developers – CC BY-SA 3.0
+              https://commons.wikimedia.org/wiki/File:LXQt_2.0.0_Ambiance_screenshot.png
+i3.jpg        I3 window manager screenshot.png – Michael Stapelberg – CC BY-SA 3.0
+              https://commons.wikimedia.org/wiki/File:I3_window_manager_screenshot.png
+sway.jpg      Sway 1.4 Window Manager.png – Tomskyhaha – CC BY-SA 4.0
+              https://commons.wikimedia.org/wiki/File:Sway_1.4_Window_Manager.png
+niri.jpg      Illustration made for Simon Linux using the niri logo (Niri logo.svg – Niri team – GPLv3)
+              https://commons.wikimedia.org/wiki/File:Niri_logo.svg

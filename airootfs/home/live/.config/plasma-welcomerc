@@ -1,0 +1,6 @@
+[General]
+# Simon Linux: never auto-open the KDE Welcome Center (first login / live session).
+# It can still be started from the menu.
+LastSeenVersion=99.0.0
+ShowUpdatePage=false
+LiveEnvironment=false

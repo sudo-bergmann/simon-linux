@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Install Simons Linux
+Comment=Install Simon Linux to this computer
+Exec=/usr/local/bin/simon-installer
+Icon=calamares
+Terminal=false
+Categories=System;

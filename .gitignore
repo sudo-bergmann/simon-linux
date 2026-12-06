@@ -1,0 +1,22 @@
+# Copyrighted splash art – only used locally, never commit
+syslinux/splash.png
+
+# Build artefacts / work dirs
+*.iso
+*.pkg.tar.zst
+*.pkg.tar.zst.sig
+*.log
+work/
+out/
+archiso-work/
+
+# Copy of ~/localrepo that build.sh bundles into the ISO
+airootfs/opt/simon-localrepo/
+
+# AUR package clones (build.sh clones them automatically) incl. src/ and pkg/
+aur/
+
+# Old/backup files moved out of airootfs
+_old/
+*.save
+*~

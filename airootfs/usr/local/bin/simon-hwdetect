@@ -1,0 +1,67 @@
+#!/usr/bin/env bash
+# Simon Linux – hardware detection (GPU drivers + CPU microcode)
+
+LOG=/var/log/simon-hwdetect.log
+exec > >(tee -a "$LOG") 2>&1
+
+pkgs=()
+
+# --- CPU: remove the microcode that isn't needed ---
+cpu_vendor=$(grep -m1 vendor_id /proc/cpuinfo | awk '{print $3}')
+echo "CPU vendor: $cpu_vendor"
+case "$cpu_vendor" in
+    GenuineIntel) remove_ucode="amd-ucode" ;;
+    AuthenticAMD) remove_ucode="intel-ucode" ;;
+    *)            remove_ucode="" ;;
+esac
+
+# --- GPU: find all graphics cards ---
+gpus=$(lspci -nn | grep -Ei 'vga|3d|display')
+echo "Detected GPUs:"
+echo "$gpus"
+
+has_nvidia=false
+has_other=false
+
+if grep -qi 'nvidia' <<< "$gpus"; then
+    # nvidia-open only supports Turing and newer. lspci shows the chip codename,
+    # e.g. "NVIDIA Corporation AD107 [GeForce RTX 4060]":
+    # TU = Turing (GTX 16xx/RTX 20xx), GA = Ampere, GH = Hopper, AD = Ada, GB = Blackwell.
+    # Anything else (Pascal GP, Maxwell GM, Kepler GK, ...) stays on nouveau.
+    if grep -qiE 'NVIDIA Corporation (TU|GA|GH|AD|GB)[0-9]{3}' <<< "$gpus"; then
+        pkgs+=(nvidia-open nvidia-utils lib32-nvidia-utils nvidia-settings)
+        has_nvidia=true
+    else
+        echo "Older NVIDIA GPU (before Turing / GTX 16) – not supported by nvidia-open, using nouveau."
+    fi
+fi
+
+if grep -qiE 'Advanced Micro Devices|AMD/ATI|Radeon' <<< "$gpus"; then
+    pkgs+=(mesa lib32-mesa vulkan-radeon lib32-vulkan-radeon)
+    has_other=true
+fi
+
+if grep -qi 'intel' <<< "$gpus"; then
+    pkgs+=(mesa lib32-mesa vulkan-intel lib32-vulkan-intel intel-media-driver)
+    has_other=true
+fi
+
+# Laptop with integrated + NVIDIA GPU → prime-run
+if $has_nvidia && $has_other; then
+    echo "Hybrid graphics detected – adding nvidia-prime (prime-run)."
+    pkgs+=(nvidia-prime)
+fi
+
+# --- Install / remove ---
+if [ ${#pkgs[@]} -gt 0 ]; then
+    echo "Installing: ${pkgs[*]}"
+    pacman -S --needed --noconfirm "${pkgs[@]}"
+fi
+
+if [ -n "$remove_ucode" ] && pacman -Q "$remove_ucode" &>/dev/null; then
+    echo "Removing unneeded microcode: $remove_ucode"
+    pacman -Rns --noconfirm "$remove_ucode"
+fi
+
+echo "Hardware detection finished."
+exit 0

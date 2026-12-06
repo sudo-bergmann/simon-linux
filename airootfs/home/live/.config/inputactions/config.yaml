@@ -1,0 +1,49 @@
+# Simon Linux – Windows-like touchpad gestures (InputActions KWin plugin)
+# Docs: https://wiki.inputactions.org/main/config.html
+# Changes are reloaded automatically.
+#
+# Gestures configured here take priority over KWin's built-in ones
+# (block_events defaults to true); everything not listed here,
+# e.g. KWin's own 4-finger up/down, keeps working as before.
+#
+#   3 fingers up         Overview ("Task View")
+#   3 fingers down       Show desktop
+#   3 fingers left/right Switch to the previous app (Alt+Tab)
+#   4 fingers left/right Switch virtual desktop
+touchpad:
+  gestures:
+    - type: swipe
+      fingers: 3
+      direction: up
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,Overview
+
+    - type: swipe
+      fingers: 3
+      direction: down
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,Show Desktop
+
+    - type: swipe
+      fingers: 3
+      direction: left_right
+      actions:
+        - on: begin
+          input:
+            - keyboard: [ leftalt+tab ]
+
+    - type: swipe
+      fingers: 4
+      direction: left
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,Switch One Desktop to the Right
+
+    - type: swipe
+      fingers: 4
+      direction: right
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,Switch One Desktop to the Left

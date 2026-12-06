@@ -1,0 +1,27 @@
+[Added Associations]
+application/json=org.gnome.gedit.desktop;
+application/x-docbook+xml=org.gnome.gedit.desktop;
+application/x-yaml=org.gnome.gedit.desktop;
+inode/directory=org.kde.dolphin.desktop;org.gnome.Nautilus.desktop;
+text/markdown=org.gnome.gedit.desktop;
+text/plain=org.gnome.gedit.desktop;
+text/x-cmake=org.gnome.gedit.desktop;
+x-scheme-handler/discord-1223291656732934377=discord-1223291656732934377.desktop;
+x-scheme-handler/discord-455712169795780630=discord-455712169795780630.desktop;
+x-scheme-handler/http=firefox.desktop;
+x-scheme-handler/https=firefox.desktop;
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+
+[Default Applications]
+application/json=org.gnome.gedit.desktop;
+application/x-docbook+xml=org.gnome.gedit.desktop;
+application/x-yaml=org.gnome.gedit.desktop;
+inode/directory=org.kde.dolphin.desktop;
+text/markdown=org.gnome.gedit.desktop;
+text/plain=org.gnome.gedit.desktop;
+text/x-cmake=org.gnome.gedit.desktop;
+x-scheme-handler/discord-1223291656732934377=discord-1223291656732934377.desktop
+x-scheme-handler/discord-455712169795780630=discord-455712169795780630.desktop
+x-scheme-handler/http=firefox.desktop;
+x-scheme-handler/https=firefox.desktop;
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
