@@ -20,3 +20,9 @@ aur/
 _old/
 *.save
 *~
+
+# makepkg output inside pkgbuilds/ (keep only PKGBUILD/.SRCINFO and patches)
+pkgbuilds/*/src/
+pkgbuilds/*/pkg/
+pkgbuilds/*/*.tar.gz
+pkgbuilds/*/PKGBUILD.simon

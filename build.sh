@@ -28,7 +28,7 @@ STAMP_DIR="$REPO/.stamps"
 # versions changes, the package is rebuilt with a bumped pkgrel
 # (e.g. calamares links libpython3.x, KWin plugins must match the KWin version).
 PACKAGES=(
-  "calamares|$HOME/calamares-pkgbuild|local|python kpmcore qt6-base qt6-declarative kcoreaddons yaml-cpp libpwquality"
+  "calamares|$PROFILE/pkgbuilds/calamares|local|python kpmcore qt6-base qt6-declarative kcoreaddons yaml-cpp libpwquality"
   "python-inputs|$AUR_DIR/python-inputs|aur|python"
   "python-steam|$AUR_DIR/python-steam|aur|python"
   "protonup-qt|$AUR_DIR/protonup-qt|aur|python pyside6"

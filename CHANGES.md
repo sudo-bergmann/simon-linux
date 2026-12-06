@@ -172,3 +172,8 @@
   (Wikimedia Commons; niri: drawn card with the niri logo, no suitable screenshot exists).
 - Slideshow (show.qml): the upstream example ("This is a second Slide element") replaced with
   7 Simon Linux slides, 9 s each (was 1 s), fade-in, loops; qmllint clean.
+
+### Preparing the public GitHub repo
+- Calamares PKGBUILD copied into `pkgbuilds/calamares/` (with a regenerated .SRCINFO);
+  build.sh now builds from there. `~/calamares-pkgbuild` is no longer used by the build.
+- README.md: features, how to build, layout, known limitations, credits/licenses.
